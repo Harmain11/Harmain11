@@ -55,3 +55,6 @@ Transformer interpretability · Model behavior under weight edits · Causal cont
 I'm interested in **constructive criticism, independent replications, and collaborations** that test both positive findings and limitations. The research repository's [issues](https://github.com/Harmain11/fluid-tensors/issues) and [discussions](https://github.com/Harmain11/fluid-tensors/discussions) are open.
 
 <sub>Research author: Harmain Dastgir · Independent Researcher · [ORCID 0009-0004-1090-545X](https://orcid.org/0009-0004-1090-545X)</sub>
+
+
+[Harmain Dastgir — researcher profile](https://harmain11.github.io/fluid-tensors/harmain-dastgir.html) · Transformer weight editing and weight-space programming research in Pakistan.
