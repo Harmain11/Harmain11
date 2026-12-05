@@ -17,6 +17,8 @@ I investigate how neural networks can be understood, modified and made more reli
 
 **Research update · December 5, 2026 · Pakistan**
 
+[Publications](#publications) · [Featured research](#featured-research--fluid-tensors) · [Research directions](#ongoing-research-directions) · [Engineering](#selected-engineering-work) · [Collaboration](#collaboration)
+
 </div>
 
 ## Research overview
@@ -24,6 +26,8 @@ I investigate how neural networks can be understood, modified and made more reli
 My primary research interests are **weight-space programming, transformer interpretability, model editing, neural symmetry and functional information geometry**. I aim to connect mathematical principles with experimentally testable methods for understanding and controlling neural networks, with particular attention to failure cases, numerical stability and reproducibility.
 
 ## Publications
+
+Four research publications: two solo-authored research preprints and two co-authored journal review articles. [Download BibTeX references](publications.bib) for citation managers, or visit the original publication records below.
 
 | Date | Publication | Type & access |
 | :--- | :--- | :--- |
@@ -33,6 +37,8 @@ My primary research interests are **weight-space programming, transformer interp
 | Mar 29, 2026 | **Machine Learning-Based Predictive Modeling of Microbial Community Shifts in Soil Ecosystems Under Climate-Induced Drought Stress** | Journal review article (co-authored) · [Publication](https://rcresearcharchive.com/index.php/Journal/article/view/1230) · [DOI](https://doi.org/10.5281/zenodo.24660450) |
 
 ## Featured research · Fluid Tensors
+
+**Start here:** [Latest paper and numerical supplement](https://github.com/Harmain11/fluid-tensors-edit-interactions) · [Interactive Paper 1 results](https://huggingface.co/spaces/Harmain1/fluid-tensors-paper1) · [Open replication challenge](https://github.com/Harmain11/fluid-tensors/blob/main/docs/REPLICATION_CHALLENGE.md)
 
 An open research program studying how interventions in transformer weights affect model behavior, how those effects depend on prompts, and how multiple interventions interact.
 
@@ -90,11 +96,13 @@ Current work includes manuscript preparation, evidence consolidation, and assess
 
 ## Applied machine learning publications
 
-**Tax revenue forecasting and compliance risk detection** — A co-authored review of econometric and machine learning approaches to tax forecasting, anomaly detection, compliance risk monitoring, and responsible implementation in Pakistan.
+**Tax revenue forecasting and compliance risk detection** — Unzur Naveed, Harmain Dastgir and Aroob Bin Habib. *Research Consortium Archive*, 4(2), 6472–6486 (2026). A co-authored review of econometric and machine learning approaches to tax forecasting, anomaly detection, compliance risk monitoring, and responsible implementation in Pakistan.
 
-**Soil microbiome and climate-induced drought stress** — A co-authored review of machine learning methods for predicting drought-related microbial community changes, including ensemble models, explainable AI, graph neural networks and multi-omics integration.
+**Soil microbiome and climate-induced drought stress** — Somal Munir, Muhammad Ikram, Tanveer Iqbal, Tauqeer Nasir and Harmain Dastgir. *Research Consortium Archive*, 4(2) (2026). A co-authored review of machine learning methods for predicting drought-related microbial community changes, including ensemble models, explainable AI, graph neural networks and multi-omics integration.
 
 ## Selected engineering work
+
+My engineering work spans applied machine learning, model deployment and AI-enabled software systems. I prioritize working implementations, measurable evaluation and maintainable research tooling.
 
 | Project | Focus |
 | :--- | :--- |
@@ -112,6 +120,13 @@ Current work includes manuscript preparation, evidence consolidation, and assess
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 Research practice: controlled experiments, mathematical analysis, CPU/GPU validation, archived numerical evidence, transparent negative results and reproducible evaluation.
+
+## Research standards
+
+- **Evidence:** Distinguish mathematical feasibility, numerical verification, within-model confirmation and independent replication.
+- **Transparency:** Report failed criteria and limitations alongside positive findings; do not treat a preprint as a peer-reviewed result.
+- **Reproducibility:** Provide public analysis scripts, recorded configurations and numerical supplements where redistribution is permitted.
+- **Responsible disclosure:** Keep unpublished technical materials private until they are ready for release.
 
 ## Collaboration
 
